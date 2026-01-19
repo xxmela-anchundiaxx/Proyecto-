@@ -1,0 +1,162 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "correo": "melanie@uleam.com",
+      "password": "Melanie123",
+      "rol": "admin",
+      "nombre": "Melanie",
+      "apellido": "Anchundia",
+      "foto": "foto formal.jpg"
+    },
+    {
+      "id": 2,
+      "correo": "psicologo@uleam.com",
+      "password": "Psico1234",
+      "rol": "psicologo",
+      "nombre": "Dr. Juan",
+      "apellido": "Pérez",
+      "foto": "foto formal.jpg"
+    },
+    {
+      "id": 3,
+      "correo": "estudiante@uleam.com",
+      "password": "Student123",
+      "rol": "estudiante",
+      "nombre": "Carlos",
+      "apellido": "López",
+      "cedula": "1122334455",
+      "foto": "foto formal.jpg"
+    }
+  ],
+  
+  "especialidades": [
+    {
+      "id": 1,
+      "nombre": "Psicología Clínica",
+      "descripcion": "Atención psicológica para problemas clínicos"
+    },
+    {
+      "id": 2,
+      "nombre": "Psicología Mental",
+      "descripcion": "Tratamiento de salud mental y emocional"
+    },
+    {
+      "id": 3,
+      "nombre": "Psicología Social",
+      "descripcion": "Intervención en problemas sociales y grupales"
+    },
+    {
+      "id": 4,
+      "nombre": "Psicología Educativa",
+      "descripcion": "Apoyo psicológico en el ámbito educativo"
+    }
+  ],
+  
+  "medicos": [
+    {
+      "id": 1,
+      "nombre": "Karen",
+      "apellido": "Pérez",
+      "cedula": "1234567890",
+      "especialidad": "Psicología Clínica",
+      "telefono": "0991234567",
+      "email": "karen.perez@uleam.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Mateo",
+      "apellido": "García",
+      "cedula": "0987654321",
+      "especialidad": "Psicología Mental",
+      "telefono": "0987654321",
+      "email": "mateo.garcia@uleam.com"
+    },
+    {
+      "id": 3,
+      "nombre": "Ana",
+      "apellido": "Martínez",
+      "cedula": "1122334466",
+      "especialidad": "Psicología Social",
+      "telefono": "0998765432",
+      "email": "ana.martinez@uleam.com"
+    },
+    {
+      "id": 4,
+      "nombre": "Luis",
+      "apellido": "Rodríguez",
+      "cedula": "5544332211",
+      "especialidad": "Psicología Educativa",
+      "telefono": "0976543210",
+      "email": "luis.rodriguez@uleam.com"
+    }
+  ],
+  
+  "pacientes": [
+    {
+      "id": 1,
+      "nombre": "Carlos",
+      "apellido": "López",
+      "cedula": "1122334455",
+      "fechaNacimiento": "1990-05-15",
+      "telefono": "0998765432",
+      "email": "carlos.lopez@uleam.edu.ec"
+    },
+    {
+      "id": 2,
+      "nombre": "Ahylyn",
+      "apellido": "Martínez",
+      "cedula": "5544332211",
+      "fechaNacimiento": "1998-08-20",
+      "telefono": "0976543210",
+      "email": "ahylyn.martinez@uleam.edu.ec"
+    },
+    {
+      "id": 3,
+      "nombre": "María",
+      "apellido": "Sánchez",
+      "cedula": "9988776655",
+      "fechaNacimiento": "1999-03-10",
+      "telefono": "0991234567",
+      "email": "maria.sanchez@uleam.edu.ec"
+    }
+  ],
+  
+  "citas": [
+    {
+      "id": 1,
+      "paciente": "Carlos López",
+      "medico": "Karen Pérez",
+      "especialidad": "Psicología Clínica",
+      "fecha": "2026-01-20",
+      "hora": "10:00",
+      "estado": "Pendiente",
+      "tipo": "Consulta"
+    },
+    {
+      "id": 2,
+      "paciente": "Ahylyn Martínez",
+      "medico": "Mateo García",
+      "especialidad": "Psicología Mental",
+      "fecha": "2026-01-21",
+      "hora": "14:00",
+      "estado": "Confirmada",
+      "tipo": "Consulta"
+    }
+  ],
+  
+  "historiasClinicas": [
+    {
+      "id": 1,
+      "paciente": "Carlos López",
+      "diagnostico": "Ansiedad",
+      "observaciones": "Seguimiento mensual recomendado"
+    },
+    {
+      "id": 2,
+      "paciente": "Ahylyn Martínez",
+      "diagnostico": "Estrés académico",
+      "observaciones": "Terapia cognitivo-conductual"
+    }
+  ]
+}

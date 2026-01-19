@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Psicólogo - Bienestar ULEAM</title>
+    <link rel="stylesheet" href="psicologo.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">PSI</div>
+            <div class="logo-text">
+                <h2>ULEAM</h2>
+                <p>General Anchundia</p>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="menu-title">GESTIONAR DATOS</div>
+            <div class="menu-item active" onclick="cambiarSeccion('dashboard')">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>
+                <span>Dashboard</span>
+            </div>
+            <div class="menu-item" onclick="cambiarSeccion('pacientes')">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/></svg>
+                <span>Pacientes</span>
+            </div>
+            <div class="menu-item" onclick="cambiarSeccion('citas')">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+                <span>Citas Médicas</span>
+            </div>
+            <div class="menu-item" onclick="cambiarSeccion('historias')">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span>Historias Clínicas</span>
+            </div>
+            <div class="menu-item" onclick="cerrarSesion()">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z" clip-rule="evenodd"/></svg>
+                <span>Cerrar Sesión</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header">
+            <h1>PANEL DE PSICOLOGÍA</h1>
+            <div class="header-right">
+                <div class="user-info">
+                    <img src="foto formal.jpg" alt="Usuario" class="user-avatar">
+                    <span>Dr. Psicólogo/a</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Dashboard -->
+            <div id="dashboard" class="section active">
+                <div class="dashboard-container">
+                    <div class="dashboard-header">
+                        <h2>Bienvenido! a <span>Bienestar Universitario ULEAM</span></h2>
+                    </div>
+                    <img src="psicologo.jpg" alt="Psicología" class="dashboard-image">
+                    <div class="dashboard-options">
+                        <div class="option-card" onclick="cambiarSeccion('pacientes')">
+                            <div class="option-icon">
+                                <svg fill="currentColor" width="35" height="35" viewBox="0 0 20 20"><path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/></svg>
+                            </div>
+                            <h3>PACIENTES</h3>
+                        </div>
+                        <div class="option-card" onclick="cambiarSeccion('citas')">
+                            <div class="option-icon">
+                                <svg fill="currentColor" width="35" height="35" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+                            </div>
+                            <h3>CITAS MÉDICAS</h3>
+                        </div>
+                        <div class="option-card" onclick="cambiarSeccion('historias')">
+                            <div class="option-icon">
+                                <svg fill="currentColor" width="35" height="35" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                            </div>
+                            <h3>HISTORIAS CLÍNICAS</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pacientes -->
+            <div id="pacientes" class="section">
+                <div class="content-header">
+                    <h2>Pacientes</h2>
+                    <button class="btn-nuevo" onclick="abrirModal('pacientes')">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+                        Nuevo Paciente
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Apellido</th>
+                                <th>Cédula</th>
+                                <th>Teléfono</th>
+                                <th>Opciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaPacientes">
+                            <tr><td colspan="5" class="no-results">Cargando...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Citas -->
+            <div id="citas" class="section">
+                <div class="content-header">
+                    <h2>Citas Médicas</h2>
+                    <button class="btn-nuevo" onclick="abrirModal('citas')">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+                        Nueva Cita
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Paciente</th>
+                                <th>Fecha</th>
+                                <th>Hora</th>
+                                <th>Estado</th>
+                                <th>Opciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaCitas">
+                            <tr><td colspan="5" class="no-results">Cargando...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Historias Clínicas -->
+            <div id="historias" class="section">
+                <div class="content-header">
+                    <h2>Historias Clínicas</h2>
+                    <button class="btn-nuevo" onclick="abrirModal('historias')">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+                        Nueva Historia
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Paciente</th>
+                                <th>Diagnóstico</th>
+                                <th>Observaciones</th>
+                                <th>Opciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaHistorias">
+                            <tr><td colspan="4" class="no-results">Cargando...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitulo">Título</h3>
+                <button class="close" onclick="cerrarModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="formulario"></form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancelar" onclick="cerrarModal()">Cancelar</button>
+                <button class="btn-guardar" onclick="guardar()">Guardar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORREGIDO: Se agregó la importación de api.js -->
+    <script src="api.js"></script>
+    <script src="psicologo.js"></script>
+</body>
+</html>
